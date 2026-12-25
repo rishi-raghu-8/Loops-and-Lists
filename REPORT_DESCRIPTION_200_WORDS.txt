@@ -1,0 +1,13 @@
+Week 2 – Loops and Lists | Internship Task Description
+
+This report presents the practical work completed as part of Week 2 of my internship, focusing on Python loops and lists. The main objective of this task was to understand how loops can repeat instructions efficiently and how lists can store and process multiple values. All three programs were developed in Python and prepared for execution using Google Colab.
+
+The first program generates the multiplication table of any number entered by the user. It uses a for loop to repeat the multiplication operation from 1 to 10. This program helped me understand iteration, loop variables and how repeated tasks can be performed without writing the same statement multiple times.
+
+The second program performs a student marks analysis using two lists. One list stores the names of ten students, while the other stores their corresponding marks. After collecting and validating the inputs, the program calculates the class average, identifies the highest scorer and the lowest scorer, and counts how many students scored above the class average. It also handles cases where more than one student shares the highest or lowest mark.
+
+The third program is a Guess the Number game developed using a while loop and Python’s random module. The program generates a random number between 1 and 100 and asks the player to guess it. After every attempt, it displays whether the guess is too high or too low. The program also counts the number of attempts and ends when the correct number is guessed.
+
+The report includes the source code and illustrative sample outputs for all three programs. I also organised the programs and notebook in a GitHub-ready project folder. The notebook can be uploaded to Google Colab, where the code can be executed and tested with different inputs.
+
+Through this task, I improved my understanding of for loops, while loops, lists, indexing, built-in functions such as sum(), max() and min(), and the random module. This assignment strengthened my logical thinking and helped me learn how to process collections of data and build interactive programs using Python.
